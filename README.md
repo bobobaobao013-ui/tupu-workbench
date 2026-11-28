@@ -1,80 +1,124 @@
-# 图谱工作台 · Cloudflare Pages 发布包
+# 图谱工作台 · Tupu Workbench
 
-当前工作台是纯静态网页。此发布包将现有 HTML 原样放到 public/index.html，保留全部图表、组合海报、导入、动画与导出功能。
+**把数据做成图表，也做成完整的数据海报。**
 
-不需要 Node.js 构建、后台服务器、数据库或 API 密钥。
+A local-first chart and infographic editor. Editable SVG, animated charts, and data-driven poster templates — in a single HTML file.
 
-## 文件
+[**在线体验 →**](https://tupuworkbench.tupustudio.workers.dev/) · [下载单文件 HTML](https://github.com/bobobaobao013-ui/tupu-workbench/raw/refs/heads/main/public/index.html) · [English](README.en.md) · [示例工程](showcase/README.md) · [MIT License](LICENSE)
 
-- public/index.html：真正要发布的工作台。
-- deploy-settings.json：本项目的部署参数，供填写时对照。
-- README.md：本说明。
+![图谱工作台：用现有图种生成图表模块，编排文化、生态与声音主题的数据作品](showcase/cover.jpg)
 
-## 第一步：把代码保存到 GitHub
+| 103 个图表与海报模板 | 15 个组合海报模板 | 96 套配色预设 | 10 种导出格式 |
+| :---: | :---: | :---: | :---: |
+| 88 个基础图表，覆盖比较、趋势、分布、关系与时序 | 多种图表共用数据，联动生成整页内容 | 国风、莫兰迪、清新、同色阶、高级灰与荧光 | SVG / PNG / JPG / PDF / GIF / MP4 / WebM / HTML / CSV / JSON |
 
-1. 打开 https://github.com/new 并登录你的 GitHub。
-2. 仓库名建议填写 tupu-workbench。可以选择 Private，Cloudflare Pages 也支持连接私有仓库。
-3. 勾选添加 README，创建仓库，以便有一个初始分支。
-4. 回到仓库首页，选择 Add file → Upload files。
-5. 解压发布包，将 public 文件夹和 deploy-settings.json 上传到仓库根目录。README.md 可替换仓库初始化时的说明。
-6. 提交保存。确认仓库里实际存在 public/index.html。
+不必从零写可视化代码。选一个模板，导入表格，调整配色、文字与背景，导出后继续设计。适合做信息设计练习、作品集、数据新闻、研究展示和社交平台长图。
 
-上传的是解压后的文件，不是 ZIP 本身。public 文件夹里应直接看到 index.html。
+## 看看实际怎么用
 
-## 第二步：连接 Cloudflare Pages
+下面是当前工作台的实际操作：选择海报 → 导入 CSV → 修改数据 → 切换配色 → 播放动画 → 导出 SVG。
 
-1. 打开 https://dash.cloudflare.com/ 并登录。
-2. 进入 Workers & Pages，选择 Create application。
-3. 进入 Pages 分页，选择 Import an existing Git repository；部分界面显示为 Connect to Git。
-4. 选择 GitHub，按页面提示安装并授权 Cloudflare Workers & Pages。
-5. 在仓库权限中，可选 Only select repositories，仅选择 tupu-workbench。
-6. 返回 Cloudflare，选择该仓库并进入 Begin setup。
+![实际工作台操作动图：导入数据、联动更新多图、改配色、预览动画和打开导出面板](showcase/workflow.gif)
 
-若页面要求填写 Deploy command 或给出 npx wrangler deploy，请返回 Pages 的 Git 仓库导入流程，使用下面这组 Pages 设置。
+[查看完整工作台截图](showcase/workbench.jpg)
 
-## 第三步：按实际项目填写参数
+### 一张表，联动一整页
 
-| 设置 | 填写 |
+在「组合海报」里，主图、辅助图和关键数字来自同一份数据。修改数据后，关联模块一起更新；切回「基础图表」时，两边各自保留编辑进度。
+
+| 你想做什么 | 工作台提供什么 |
 | --- | --- |
-| Project name | tupu-workbench；若已占用，加一个你喜欢的后缀 |
-| Production branch | main；以 GitHub 上实际的默认分支名为准 |
-| Framework preset | None |
-| Build command | exit 0 |
-| Build output directory | public |
-| Root directory / Path | 留空 |
-| Environment variables | 不用添加 |
-| Custom domain | 可以暂时不配置 |
+| 一张清楚的统计图 | 柱状、条形、折线、面积、饼图、热力、散点、箱线、分布图等 |
+| 更有表现力的图形 | 极坐标柱状、三角柱状、叠叶扇形、放射花瓣、半圆气泡矩阵、弧形赛道、弦图、波面与织谱等 |
+| 一张完整的数据海报 | 15 个组合模板，包括夜间社群、织物图谱、城市声音、关系轨迹、环形年鉴等 |
+| 统一视觉风格 | 配色预设、逐色拾色器、独立背景色、自定义图片背景，以及阴影、发光、纸感等效果 |
+| 精简辅助信息 | 标题、图注、图例、坐标轴、参考线等开关，以及分别可调的文字尺寸；具体选项随图种变化 |
+| 接着用设计软件加工 | 导出带文字节点的 SVG，在 Illustrator 等软件中继续修改 |
 
-此项目没有编译步骤。exit 0 直接以成功状态结束构建，Cloudflare 随后发布 public 目录。
+[查看全部 103 个模板 →](showcase/TEMPLATES.md)
 
-点击 Save and Deploy，等待页面显示部署成功。复制页面实际给出的 HTTPS 网址，通常以 .pages.dev 结尾。
+## 用现有图种做出的作品
 
-## 第四步：验证发布结果
+**下面三张是图表模块导出后的排版示例。** 每个小图都由本仓库的工作台生成，整页标题、裁切、位置与编排另行设计；它们不是一个按钮直接复刻的整页模板。图中使用合成演示数据。
 
-使用刚生成的网址检查：
+### 风起东方 · 地域 × 形态 × 材料
 
-1. 首页正常打开，能看到“图谱工作台”和图表。
-2. 基础图表、组合海报均能切换。
-3. 导入 CSV 后，数据和图形更新。
-4. 修改配色与标题有响应。
-5. 能播放动画，并实际下载一个 SVG 和透明 PNG。
-6. 刷新页面后，本浏览器的草稿还能恢复。
-7. 用手机打开网址，检查模板库和编辑面板。
+![风起东方：青绿与朱砂配色的风筝文化数据海报，包含桑基图、花瓣图、极坐标柱图与圆弧条形图](showcase/poster-kite.jpg)
 
-线上网址是否能访问，需要在真正部署完成后验证；发布包准备完成不等于已经上线。
+[7 个可导入的模块工程](showcase/README.md#风起东方) · [完整海报 SVG](showcase/wind-from-the-east.svg)
 
-## 后续更新
+<table>
+  <tr>
+    <td width="50%"><img src="showcase/poster-forest.jpg" alt="林间呼吸：鼠尾草绿生态数据海报，包含环形热力图、极坐标柱状图、圆形打包图、山脊曲线与蜂群分布图" width="100%"></td>
+    <td width="50%"><img src="showcase/poster-tide.jpg" alt="潮汐有记忆：深蓝同色系声音数据海报，包含频谱网格、环形节律、点阵和半圆气泡矩阵" width="100%"></td>
+  </tr>
+  <tr>
+    <td><strong>林间呼吸</strong><br>同色系、环形构图与多层生态观测。<br><a href="showcase/README.md#林间呼吸">7 个模块工程</a> · <a href="showcase/forest-breathing.svg">海报 SVG</a></td>
+    <td><strong>潮汐有记忆</strong><br>深蓝、频谱波面与时间节律。<br><a href="showcase/README.md#潮汐有记忆">7 个模块工程</a> · <a href="showcase/tidal-memory.svg">海报 SVG</a></td>
+  </tr>
+</table>
 
-替换 GitHub 仓库中的 public/index.html 并提交后，已连接的 Pages 项目会自动重新部署。
+想先试能直接生成整页的模板？这里还有 [3 个原生组合海报工程](showcase/README.md#原生组合海报)，导入 JSON 后即可编辑。
 
-草稿保存于各自浏览器本地。第一次从本地文件切换到线上网址，可先导出 JSON 工程，再在网页导入，继续编辑自己的作品。
+## 立即开始
 
-## 官方参考
+### 在线使用
 
-- 静态 HTML：https://developers.cloudflare.com/pages/framework-guides/deploy-anything/
-- GitHub 连接：https://developers.cloudflare.com/pages/configuration/git-integration/github-integration/
-- 构建设置：https://developers.cloudflare.com/pages/configuration/build-configuration/
+打开 [图谱工作台](https://tupuworkbench.tupustudio.workers.dev/)，选择「基础图表」或「组合海报」，载入示例或导入自己的数据。
 
-发布包对应工作台第 33 版，HTML SHA-256：
+演示站使用 Cloudflare Workers。不同地区与运营商的访问情况可能不同；也可以下载 HTML，在本地使用。
 
-    9815be7db8c25941bb337b1b1e3120bc755af1d40f84265ad9f756ed051a6485
+### 本地使用：不需要安装依赖
+
+1. [下载 `public/index.html`](https://github.com/bobobaobao013-ui/tupu-workbench/raw/refs/heads/main/public/index.html)。
+2. 用现代桌面浏览器打开。
+3. 选择模板，导入 CSV / TSV / XLSX / JSON，调整数据映射。
+4. 修改样式，预览动画，导出作品。
+
+也可以克隆后启动一个静态服务器：
+
+```bash
+git clone https://github.com/bobobaobao013-ui/tupu-workbench.git
+cd tupu-workbench
+python3 -m http.server 8080 --directory public
+```
+
+然后打开 <http://localhost:8080>。Windows 如果没有 `python3` 命令，可以改用 `python`。
+
+### 导出后还能做什么
+
+| 格式 | 用途 |
+| --- | --- |
+| **SVG** | 矢量图形与文字继续编辑；打开到 Illustrator 后，文字显示还取决于本机字体 |
+| **PNG / JPG / PDF** | 作品集、文档、演示与社交平台；PNG 支持透明背景 |
+| **GIF / MP4 / WebM** | 图表动画；视频格式是否可用取决于浏览器的编码支持 |
+| **HTML** | 分享可播放的独立图表网页 |
+| **CSV / JSON** | 保存数据、备份工程、换设备继续编辑 |
+
+## 本地处理与草稿
+
+工作台的表格解析、绘图和导出在浏览器内完成；本项目没有业务数据上传接口，也不需要 API Key。草稿保存在当前浏览器的本地存储中。
+
+换域名、换浏览器、清除浏览数据或换设备前，请先导出 JSON 工程。自定义背景图片也会占用本地存储，重要作品建议保留工程备份。
+
+## 开发与部署
+
+当前应用是一个自包含的 HTML 文件：
+
+- [`public/index.html`](public/index.html)：工作台页面、样式、模板、渲染与导出逻辑。
+- [`showcase/`](showcase/README.md)：24 个可导入工程，以及 3 张排版示例的完整 SVG。
+- [`showcase/TEMPLATES.md`](showcase/TEMPLATES.md)：图种目录与组合海报清单。
+- [`showcase/DEPLOYMENT.md`](showcase/DEPLOYMENT.md)：静态部署参数。
+- [`CONTRIBUTING.md`](CONTRIBUTING.md)：反馈问题、补充图种与贡献方式。
+
+不需要 Node.js 构建、后端服务或数据库。支持托管静态文件的平台均可部署。
+
+## 一起把图表做得更好
+
+欢迎在 [Issues](https://github.com/bobobaobao013-ui/tupu-workbench/issues) 提交新图种建议、数据映射问题或浏览器兼容问题，也欢迎通过 Pull Request 改进模板、配色和示例。
+
+如果它帮你完成了一张图，欢迎给项目一个 **Star**，或分享你的作品和用法。真实案例会帮助这个工具继续成长。
+
+## License
+
+[MIT](LICENSE) · Copyright © 2026 Tupu Workbench contributors.
