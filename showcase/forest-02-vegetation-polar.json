@@ -1,0 +1,312 @@
+{
+  "version": 16,
+  "type": "polarColumns",
+  "dataMode": "custom",
+  "table": [
+    [
+      "植被记录",
+      "记录数量",
+      "类型"
+    ],
+    [
+      "松·Ⅰ",
+      "13",
+      "松"
+    ],
+    [
+      "松·Ⅱ",
+      "23",
+      "松"
+    ],
+    [
+      "松·Ⅲ",
+      "23",
+      "松"
+    ],
+    [
+      "栎·Ⅰ",
+      "22",
+      "栎"
+    ],
+    [
+      "栎·Ⅱ",
+      "29",
+      "栎"
+    ],
+    [
+      "栎·Ⅲ",
+      "37",
+      "栎"
+    ],
+    [
+      "桦·Ⅰ",
+      "33",
+      "桦"
+    ],
+    [
+      "桦·Ⅱ",
+      "46",
+      "桦"
+    ],
+    [
+      "桦·Ⅲ",
+      "38",
+      "桦"
+    ],
+    [
+      "榆·Ⅰ",
+      "32",
+      "榆"
+    ],
+    [
+      "榆·Ⅱ",
+      "48",
+      "榆"
+    ],
+    [
+      "榆·Ⅲ",
+      "66",
+      "榆"
+    ],
+    [
+      "槭·Ⅰ",
+      "12",
+      "槭"
+    ],
+    [
+      "槭·Ⅱ",
+      "19",
+      "槭"
+    ],
+    [
+      "槭·Ⅲ",
+      "17",
+      "槭"
+    ],
+    [
+      "杉·Ⅰ",
+      "22",
+      "杉"
+    ],
+    [
+      "杉·Ⅱ",
+      "25",
+      "杉"
+    ],
+    [
+      "杉·Ⅲ",
+      "30",
+      "杉"
+    ],
+    [
+      "竹·Ⅰ",
+      "23",
+      "竹"
+    ],
+    [
+      "竹·Ⅱ",
+      "41",
+      "竹"
+    ],
+    [
+      "竹·Ⅲ",
+      "42",
+      "竹"
+    ],
+    [
+      "蕨·Ⅰ",
+      "34",
+      "蕨"
+    ],
+    [
+      "蕨·Ⅱ",
+      "45",
+      "蕨"
+    ],
+    [
+      "蕨·Ⅲ",
+      "56",
+      "蕨"
+    ],
+    [
+      "苔·Ⅰ",
+      "46",
+      "苔"
+    ],
+    [
+      "苔·Ⅱ",
+      "64",
+      "苔"
+    ],
+    [
+      "苔·Ⅲ",
+      "54",
+      "苔"
+    ],
+    [
+      "藤·Ⅰ",
+      "15",
+      "藤"
+    ],
+    [
+      "藤·Ⅱ",
+      "22",
+      "藤"
+    ],
+    [
+      "藤·Ⅲ",
+      "29",
+      "藤"
+    ],
+    [
+      "灌·Ⅰ",
+      "24",
+      "灌"
+    ],
+    [
+      "灌·Ⅱ",
+      "37",
+      "灌"
+    ],
+    [
+      "灌·Ⅲ",
+      "34",
+      "灌"
+    ],
+    [
+      "草·Ⅰ",
+      "35",
+      "草"
+    ],
+    [
+      "草·Ⅱ",
+      "41",
+      "草"
+    ],
+    [
+      "草·Ⅲ",
+      "48",
+      "草"
+    ]
+  ],
+  "map": {
+    "label": 0,
+    "group": 2,
+    "secondary": -1,
+    "annotation": -1,
+    "values": [
+      1
+    ]
+  },
+  "style": {
+    "atlasSpread": 0.84,
+    "atlasDepth": 145,
+    "atlasElevation": 290,
+    "atlasBands": 6,
+    "atlasShape": "leaf",
+    "atlasPattern": "grid",
+    "atlasProfileLayout": "stack",
+    "atlasDotColumns": 48,
+    "atlasCenterLabel": "",
+    "smooth": "auto",
+    "connectors": true,
+    "centerTotal": true,
+    "outliers": true,
+    "areaOpacity": 0.45,
+    "radialThreads": 23,
+    "radialSpacing": 0.78,
+    "radialScale": 1,
+    "terrainLevels": 16,
+    "clusterGap": 0.055,
+    "clusterSize": 1,
+    "bloomSize": 1,
+    "sectorGap": 0.026,
+    "startAngle": -109,
+    "tileGap": 4,
+    "waffleSide": 10,
+    "funnelGap": 5,
+    "funnelWidth": 0.63,
+    "gaugeMax": "",
+    "bubbleSize": 40,
+    "markStroke": 1.2,
+    "xMin": "",
+    "xMax": "",
+    "heatLow": "",
+    "heatHigh": "",
+    "radarRings": 4,
+    "binCount": 0,
+    "sankeyWidth": 13,
+    "sankeyGap": 12,
+    "sankeyOpacity": 0.46,
+    "finish": "clean",
+    "finishStrength": 0.55,
+    "theme": "laserBlue",
+    "colors": [
+      "#36564c",
+      "#6c8674",
+      "#9eaf98",
+      "#bfccb5",
+      "#4d6d64",
+      "#7f9b8d",
+      "#9caea8",
+      "#c2cec5"
+    ],
+    "paper": "#d8ddd4",
+    "ink": "#293d38",
+    "fill": "series",
+    "opacity": 1,
+    "stroke": 1.5,
+    "point": 3.5,
+    "round": 1,
+    "barWidth": 0.64,
+    "inner": 0.79,
+    "font": "system",
+    "posterFont": "serif",
+    "titleSize": 50,
+    "posterTitleSize": 68,
+    "subtitleSize": 17,
+    "labelSize": 22,
+    "legendSize": 17,
+    "axisSize": 21,
+    "captionSize": 16,
+    "peakSize": 64,
+    "alignment": "left",
+    "legendAt": "bottom",
+    "showTitle": false,
+    "showSubtitle": false,
+    "showLabels": false,
+    "showGrid": true,
+    "showNotes": false,
+    "showSource": false,
+    "showSummary": false,
+    "showFrameLines": false,
+    "gridDirection": "both",
+    "gridWidth": 0.5,
+    "gridColor": "#acb8aa",
+    "showAxis": false,
+    "showLegend": false,
+    "tooltips": true,
+    "xTitle": "",
+    "yTitle": "",
+    "min": "",
+    "max": ""
+  },
+  "canvas": {
+    "width": 1200,
+    "height": 780,
+    "layout": "chart",
+    "transparent": true,
+    "background": null,
+    "manualInk": false,
+    "title": "forest-02-vegetation-polar",
+    "subtitle": "",
+    "unit": "",
+    "source": "合成演示数据",
+    "credit": "",
+    "logo": "",
+    "watermark": "",
+    "duration": 3.8,
+    "delay": 0.15,
+    "animation": "auto"
+  }
+}

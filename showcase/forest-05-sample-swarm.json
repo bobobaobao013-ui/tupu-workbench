@@ -1,0 +1,492 @@
+{
+  "version": 16,
+  "type": "swarmStudy",
+  "dataMode": "custom",
+  "table": [
+    [
+      "样本",
+      "读数",
+      "分组"
+    ],
+    [
+      "S1",
+      "35",
+      "溪谷"
+    ],
+    [
+      "S2",
+      "45.3",
+      "溪谷"
+    ],
+    [
+      "S3",
+      "50",
+      "溪谷"
+    ],
+    [
+      "S4",
+      "46.8",
+      "溪谷"
+    ],
+    [
+      "S5",
+      "38.2",
+      "溪谷"
+    ],
+    [
+      "S6",
+      "25.2",
+      "溪谷"
+    ],
+    [
+      "S7",
+      "23",
+      "溪谷"
+    ],
+    [
+      "S8",
+      "28.8",
+      "溪谷"
+    ],
+    [
+      "S9",
+      "39.5",
+      "溪谷"
+    ],
+    [
+      "S10",
+      "49.3",
+      "溪谷"
+    ],
+    [
+      "S11",
+      "47.9",
+      "溪谷"
+    ],
+    [
+      "S12",
+      "43.6",
+      "溪谷"
+    ],
+    [
+      "S13",
+      "34.7",
+      "溪谷"
+    ],
+    [
+      "S14",
+      "27.2",
+      "溪谷"
+    ],
+    [
+      "S15",
+      "26.3",
+      "溪谷"
+    ],
+    [
+      "S16",
+      "28",
+      "溪谷"
+    ],
+    [
+      "S17",
+      "39",
+      "溪谷"
+    ],
+    [
+      "S18",
+      "48.2",
+      "溪谷"
+    ],
+    [
+      "S1",
+      "54.9",
+      "坡地"
+    ],
+    [
+      "S2",
+      "57.7",
+      "坡地"
+    ],
+    [
+      "S3",
+      "52.7",
+      "坡地"
+    ],
+    [
+      "S4",
+      "43.7",
+      "坡地"
+    ],
+    [
+      "S5",
+      "36.7",
+      "坡地"
+    ],
+    [
+      "S6",
+      "31.5",
+      "坡地"
+    ],
+    [
+      "S7",
+      "39",
+      "坡地"
+    ],
+    [
+      "S8",
+      "50.1",
+      "坡地"
+    ],
+    [
+      "S9",
+      "58.7",
+      "坡地"
+    ],
+    [
+      "S10",
+      "60.2",
+      "坡地"
+    ],
+    [
+      "S11",
+      "49.4",
+      "坡地"
+    ],
+    [
+      "S12",
+      "40.2",
+      "坡地"
+    ],
+    [
+      "S13",
+      "34",
+      "坡地"
+    ],
+    [
+      "S14",
+      "35",
+      "坡地"
+    ],
+    [
+      "S15",
+      "43.3",
+      "坡地"
+    ],
+    [
+      "S16",
+      "49.5",
+      "坡地"
+    ],
+    [
+      "S17",
+      "57.3",
+      "坡地"
+    ],
+    [
+      "S18",
+      "57.6",
+      "坡地"
+    ],
+    [
+      "S1",
+      "64.8",
+      "林缘"
+    ],
+    [
+      "S2",
+      "58.4",
+      "林缘"
+    ],
+    [
+      "S3",
+      "49.2",
+      "林缘"
+    ],
+    [
+      "S4",
+      "43.6",
+      "林缘"
+    ],
+    [
+      "S5",
+      "45.5",
+      "林缘"
+    ],
+    [
+      "S6",
+      "49.4",
+      "林缘"
+    ],
+    [
+      "S7",
+      "60.4",
+      "林缘"
+    ],
+    [
+      "S8",
+      "67.6",
+      "林缘"
+    ],
+    [
+      "S9",
+      "67.1",
+      "林缘"
+    ],
+    [
+      "S10",
+      "59.9",
+      "林缘"
+    ],
+    [
+      "S11",
+      "45.9",
+      "林缘"
+    ],
+    [
+      "S12",
+      "41.2",
+      "林缘"
+    ],
+    [
+      "S13",
+      "44.3",
+      "林缘"
+    ],
+    [
+      "S14",
+      "53.8",
+      "林缘"
+    ],
+    [
+      "S15",
+      "64.7",
+      "林缘"
+    ],
+    [
+      "S16",
+      "65.9",
+      "林缘"
+    ],
+    [
+      "S17",
+      "64.2",
+      "林缘"
+    ],
+    [
+      "S18",
+      "56.4",
+      "林缘"
+    ],
+    [
+      "S1",
+      "63.8",
+      "密林"
+    ],
+    [
+      "S2",
+      "55",
+      "密林"
+    ],
+    [
+      "S3",
+      "51.1",
+      "密林"
+    ],
+    [
+      "S4",
+      "55",
+      "密林"
+    ],
+    [
+      "S5",
+      "64.9",
+      "密林"
+    ],
+    [
+      "S6",
+      "70.5",
+      "密林"
+    ],
+    [
+      "S7",
+      "76",
+      "密林"
+    ],
+    [
+      "S8",
+      "73.5",
+      "密林"
+    ],
+    [
+      "S9",
+      "65.3",
+      "密林"
+    ],
+    [
+      "S10",
+      "56.9",
+      "密林"
+    ],
+    [
+      "S11",
+      "49",
+      "密林"
+    ],
+    [
+      "S12",
+      "54",
+      "密林"
+    ],
+    [
+      "S13",
+      "64.4",
+      "密林"
+    ],
+    [
+      "S14",
+      "74.6",
+      "密林"
+    ],
+    [
+      "S15",
+      "79",
+      "密林"
+    ],
+    [
+      "S16",
+      "70.5",
+      "密林"
+    ],
+    [
+      "S17",
+      "61.8",
+      "密林"
+    ],
+    [
+      "S18",
+      "53.9",
+      "密林"
+    ]
+  ],
+  "map": {
+    "label": 0,
+    "group": 2,
+    "secondary": -1,
+    "annotation": -1,
+    "values": [
+      1
+    ]
+  },
+  "style": {
+    "atlasSpread": 0.84,
+    "atlasDepth": 145,
+    "atlasElevation": 290,
+    "atlasBands": 6,
+    "atlasShape": "leaf",
+    "atlasPattern": "grid",
+    "atlasProfileLayout": "stack",
+    "atlasDotColumns": 48,
+    "atlasCenterLabel": "",
+    "smooth": "auto",
+    "connectors": true,
+    "centerTotal": true,
+    "outliers": true,
+    "areaOpacity": 0.45,
+    "radialThreads": 23,
+    "radialSpacing": 0.78,
+    "radialScale": 1,
+    "terrainLevels": 16,
+    "clusterGap": 0.055,
+    "clusterSize": 1,
+    "bloomSize": 1,
+    "sectorGap": 0.026,
+    "startAngle": -90,
+    "tileGap": 4,
+    "waffleSide": 10,
+    "funnelGap": 5,
+    "funnelWidth": 0.63,
+    "gaugeMax": "",
+    "bubbleSize": 40,
+    "markStroke": 1.2,
+    "xMin": "",
+    "xMax": "",
+    "heatLow": "",
+    "heatHigh": "",
+    "radarRings": 4,
+    "binCount": 0,
+    "sankeyWidth": 13,
+    "sankeyGap": 12,
+    "sankeyOpacity": 0.46,
+    "finish": "clean",
+    "finishStrength": 0.55,
+    "theme": "petrol",
+    "colors": [
+      "#36564c",
+      "#6c8674",
+      "#9eaf98",
+      "#bfccb5",
+      "#4d6d64",
+      "#7f9b8d",
+      "#9caea8",
+      "#c2cec5"
+    ],
+    "paper": "#d8ddd4",
+    "ink": "#293d38",
+    "fill": "series",
+    "opacity": 1,
+    "stroke": 1.2,
+    "point": 5,
+    "round": 5,
+    "barWidth": 0.7,
+    "inner": 0.68,
+    "font": "system",
+    "posterFont": "serif",
+    "titleSize": 45,
+    "posterTitleSize": 54,
+    "subtitleSize": 17,
+    "labelSize": 24,
+    "legendSize": 17,
+    "axisSize": 24,
+    "captionSize": 16,
+    "peakSize": 52,
+    "alignment": "left",
+    "legendAt": "bottom",
+    "showTitle": false,
+    "showSubtitle": false,
+    "showLabels": false,
+    "showGrid": false,
+    "showNotes": false,
+    "showSource": false,
+    "showSummary": false,
+    "showFrameLines": false,
+    "gridDirection": "both",
+    "gridWidth": 1,
+    "gridColor": "",
+    "showAxis": true,
+    "showLegend": false,
+    "tooltips": true,
+    "xTitle": "",
+    "yTitle": "",
+    "min": "",
+    "max": ""
+  },
+  "canvas": {
+    "width": 1200,
+    "height": 780,
+    "layout": "chart",
+    "transparent": true,
+    "background": null,
+    "manualInk": false,
+    "title": "forest-05-sample-swarm",
+    "subtitle": "",
+    "unit": "",
+    "source": "合成演示数据",
+    "credit": "",
+    "logo": "",
+    "watermark": "",
+    "duration": 1.8,
+    "delay": 0.15,
+    "animation": "auto"
+  }
+}

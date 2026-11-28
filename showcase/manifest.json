@@ -1,0 +1,155 @@
+{
+  "source": {
+    "file": "public/index.html",
+    "sha256": "9815be7db8c25941bb337b1b1e3120bc755af1d40f84265ad9f756ed051a6485"
+  },
+  "syntheticData": true,
+  "editorialLayouts": [
+    {
+      "title": "风起东方",
+      "file": "wind-from-the-east.svg",
+      "nativePoster": false,
+      "modules": [
+        {
+          "file": "kite-01-region-to-form.json",
+          "type": "sankey",
+          "rows": 24
+        },
+        {
+          "file": "kite-02-form-to-material.json",
+          "type": "sankey",
+          "rows": 30
+        },
+        {
+          "file": "kite-03-beijing-petals.json",
+          "type": "radialPetals",
+          "rows": 6
+        },
+        {
+          "file": "kite-04-tianjin-leaves.json",
+          "type": "fanPetals",
+          "rows": 6
+        },
+        {
+          "file": "kite-05-weifang-polar.json",
+          "type": "polarColumns",
+          "rows": 12
+        },
+        {
+          "file": "kite-06-nantong-arcs.json",
+          "type": "arcBars",
+          "rows": 6
+        },
+        {
+          "file": "kite-07-cultural-orbit.json",
+          "type": "radialHeat",
+          "rows": 24
+        }
+      ]
+    },
+    {
+      "title": "林间呼吸",
+      "file": "forest-breathing.svg",
+      "nativePoster": false,
+      "modules": [
+        {
+          "file": "forest-01-canopy-heat.json",
+          "type": "radialHeat",
+          "rows": 24
+        },
+        {
+          "file": "forest-02-vegetation-polar.json",
+          "type": "polarColumns",
+          "rows": 36
+        },
+        {
+          "file": "forest-03-understory-pack.json",
+          "type": "circlePack",
+          "rows": 8
+        },
+        {
+          "file": "forest-04-humidity-ridges.json",
+          "type": "threadRidges",
+          "rows": 144
+        },
+        {
+          "file": "forest-05-sample-swarm.json",
+          "type": "swarmStudy",
+          "rows": 72
+        },
+        {
+          "file": "forest-06-empirical-curve.json",
+          "type": "ecdfPlot",
+          "rows": 96
+        },
+        {
+          "file": "forest-07-leaf-reading.json",
+          "type": "fanPetals",
+          "rows": 5
+        }
+      ]
+    },
+    {
+      "title": "潮汐有记忆",
+      "file": "tidal-memory.svg",
+      "nativePoster": false,
+      "modules": [
+        {
+          "file": "ocean-01-spectral-surface.json",
+          "type": "spectralMesh",
+          "rows": 48
+        },
+        {
+          "file": "ocean-02-rhythm-wheel.json",
+          "type": "rhythmWheel",
+          "rows": 48
+        },
+        {
+          "file": "ocean-03-frequency-pulse.json",
+          "type": "pulseMatrix",
+          "rows": 14
+        },
+        {
+          "file": "ocean-04-depth-events.json",
+          "type": "halfBubbleMatrix",
+          "rows": 64
+        },
+        {
+          "file": "ocean-05-three-profiles.json",
+          "type": "threadRidges",
+          "rows": 75
+        },
+        {
+          "file": "ocean-06-time-rose.json",
+          "type": "rose",
+          "rows": 12
+        },
+        {
+          "file": "ocean-07-distant-orbits.json",
+          "type": "arcBars",
+          "rows": 8
+        }
+      ]
+    }
+  ],
+  "nativePosters": [
+    {
+      "file": "textileAtlas.json",
+      "type": "textileAtlas",
+      "nativePoster": true,
+      "rows": 288
+    },
+    {
+      "file": "citySoundAtlas.json",
+      "type": "citySoundAtlas",
+      "nativePoster": true,
+      "rows": 48
+    },
+    {
+      "file": "nightCommunity.json",
+      "type": "nightCommunity",
+      "nativePoster": true,
+      "rows": 144
+    }
+  ]
+}

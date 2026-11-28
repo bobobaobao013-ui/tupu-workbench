@@ -1,0 +1,252 @@
+{
+  "version": 16,
+  "type": "sankey",
+  "dataMode": "custom",
+  "table": [
+    [
+      "来源地域",
+      "流传样本",
+      "形态"
+    ],
+    [
+      "北京",
+      "24",
+      "燕"
+    ],
+    [
+      "北京",
+      "43",
+      "蝶"
+    ],
+    [
+      "北京",
+      "62",
+      "鸢"
+    ],
+    [
+      "北京",
+      "81",
+      "龙"
+    ],
+    [
+      "北京",
+      "24",
+      "几何"
+    ],
+    [
+      "北京",
+      "43",
+      "花"
+    ],
+    [
+      "天津",
+      "53",
+      "燕"
+    ],
+    [
+      "天津",
+      "79",
+      "蝶"
+    ],
+    [
+      "天津",
+      "29",
+      "鸢"
+    ],
+    [
+      "天津",
+      "55",
+      "龙"
+    ],
+    [
+      "天津",
+      "81",
+      "几何"
+    ],
+    [
+      "天津",
+      "31",
+      "花"
+    ],
+    [
+      "潍坊",
+      "82",
+      "燕"
+    ],
+    [
+      "潍坊",
+      "39",
+      "蝶"
+    ],
+    [
+      "潍坊",
+      "72",
+      "鸢"
+    ],
+    [
+      "潍坊",
+      "29",
+      "龙"
+    ],
+    [
+      "潍坊",
+      "62",
+      "几何"
+    ],
+    [
+      "潍坊",
+      "95",
+      "花"
+    ],
+    [
+      "南通",
+      "35",
+      "燕"
+    ],
+    [
+      "南通",
+      "75",
+      "蝶"
+    ],
+    [
+      "南通",
+      "39",
+      "鸢"
+    ],
+    [
+      "南通",
+      "79",
+      "龙"
+    ],
+    [
+      "南通",
+      "43",
+      "几何"
+    ],
+    [
+      "南通",
+      "83",
+      "花"
+    ]
+  ],
+  "map": {
+    "label": 0,
+    "group": 2,
+    "secondary": -1,
+    "annotation": -1,
+    "values": [
+      1
+    ]
+  },
+  "style": {
+    "atlasSpread": 0.84,
+    "atlasDepth": 145,
+    "atlasElevation": 290,
+    "atlasBands": 6,
+    "atlasShape": "leaf",
+    "atlasPattern": "grid",
+    "atlasProfileLayout": "stack",
+    "atlasDotColumns": 48,
+    "atlasCenterLabel": "",
+    "smooth": "auto",
+    "connectors": true,
+    "centerTotal": true,
+    "outliers": true,
+    "areaOpacity": 0.45,
+    "radialThreads": 23,
+    "radialSpacing": 0.78,
+    "radialScale": 1,
+    "terrainLevels": 16,
+    "clusterGap": 0.055,
+    "clusterSize": 1,
+    "bloomSize": 1,
+    "sectorGap": 0.026,
+    "startAngle": -90,
+    "tileGap": 4,
+    "waffleSide": 10,
+    "funnelGap": 5,
+    "funnelWidth": 0.63,
+    "gaugeMax": "",
+    "bubbleSize": 40,
+    "markStroke": 1.2,
+    "xMin": "",
+    "xMax": "",
+    "heatLow": "",
+    "heatHigh": "",
+    "radarRings": 4,
+    "binCount": 0,
+    "sankeyWidth": 10,
+    "sankeyGap": 8,
+    "sankeyOpacity": 0.72,
+    "finish": "clean",
+    "finishStrength": 0.55,
+    "theme": "forest",
+    "colors": [
+      "#d47758",
+      "#8cb69b",
+      "#c5b270",
+      "#789eab",
+      "#b390a2",
+      "#b7c4b3",
+      "#729482",
+      "#d5a98a"
+    ],
+    "paper": "#142e2b",
+    "ink": "#eee3c3",
+    "fill": "series",
+    "opacity": 1,
+    "stroke": 1.5,
+    "point": 3.5,
+    "round": 0,
+    "barWidth": 0.7,
+    "inner": 0.68,
+    "font": "system",
+    "posterFont": "serif",
+    "titleSize": 45,
+    "posterTitleSize": 68,
+    "subtitleSize": 17,
+    "labelSize": 22,
+    "legendSize": 17,
+    "axisSize": 21,
+    "captionSize": 16,
+    "peakSize": 64,
+    "alignment": "left",
+    "legendAt": "bottom",
+    "showTitle": false,
+    "showSubtitle": false,
+    "showLabels": false,
+    "showGrid": false,
+    "showNotes": false,
+    "showSource": false,
+    "showSummary": false,
+    "showFrameLines": false,
+    "gridDirection": "both",
+    "gridWidth": 1,
+    "gridColor": "",
+    "showAxis": false,
+    "showLegend": false,
+    "tooltips": true,
+    "xTitle": "",
+    "yTitle": "",
+    "min": "",
+    "max": ""
+  },
+  "canvas": {
+    "width": 1200,
+    "height": 780,
+    "layout": "chart",
+    "transparent": true,
+    "background": null,
+    "manualInk": false,
+    "title": "kite-01-region-to-form",
+    "subtitle": "",
+    "unit": "",
+    "source": "合成演示数据",
+    "credit": "",
+    "logo": "",
+    "watermark": "",
+    "duration": 1.8,
+    "delay": 0.15,
+    "animation": "auto"
+  }
+}
