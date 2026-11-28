@@ -1,0 +1,11 @@
+{
+  "projectNameSuggestion": "tupu-workbench",
+  "productionBranch": "main",
+  "frameworkPreset": "None",
+  "buildCommand": "exit 0",
+  "buildOutputDirectory": "public",
+  "rootDirectory": "",
+  "environmentVariables": {},
+  "sourceVersion": 33,
+  "sourceSha256": "9815be7db8c25941bb337b1b1e3120bc755af1d40f84265ad9f756ed051a6485"
+}
